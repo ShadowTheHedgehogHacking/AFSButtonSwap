@@ -1,2 +1,4 @@
 # AFSButtonSwap
-Swap the audio lines for GC / PS2 / Xbox (audio only)
+Swap the audio lines spoken from GC to PS2 or Xbox (audio only, not the subtitles written to screen)
+
+* Takes in a AFS file and will replace the 'gc_' with either '_' (PS2) or 'xb_' (Xbox).
